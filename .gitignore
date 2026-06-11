@@ -12,3 +12,4 @@ build/
 develop-eggs/
 dist/
 terraform/.terraform/
+.env
