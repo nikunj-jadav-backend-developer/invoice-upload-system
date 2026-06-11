@@ -13,3 +13,6 @@ develop-eggs/
 dist/
 terraform/.terraform/
 .env
+# Keep extension recommendations
+.vscode/*
+!.vscode/extensions.json
